@@ -1,16 +1,16 @@
 {
   "files": {
-    "main.css": "/programmer-ali-cs/golden-taste-qr-menu.git/static/css/main.b39cba43.css",
-    "main.js": "/programmer-ali-cs/golden-taste-qr-menu.git/static/js/main.7258bd5c.js",
-    "static/media/pizza.jfif": "/programmer-ali-cs/golden-taste-qr-menu.git/static/media/pizza.f17fe24035fcc2e04fa6.jfif",
-    "static/media/burgar.avif": "/programmer-ali-cs/golden-taste-qr-menu.git/static/media/burgar.c169d975dc53feb6cf2f.avif",
-    "static/media/lemonade.jfif": "/programmer-ali-cs/golden-taste-qr-menu.git/static/media/lemonade.472f419a5f44b35e4851.jfif",
-    "index.html": "/programmer-ali-cs/golden-taste-qr-menu.git/index.html",
-    "main.b39cba43.css.map": "/programmer-ali-cs/golden-taste-qr-menu.git/static/css/main.b39cba43.css.map",
-    "main.7258bd5c.js.map": "/programmer-ali-cs/golden-taste-qr-menu.git/static/js/main.7258bd5c.js.map"
+    "main.css": "/golden-taste-qr-menu.git/static/css/main.b39cba43.css",
+    "main.js": "/golden-taste-qr-menu.git/static/js/main.1bcb7bd3.js",
+    "static/media/pizza.jfif": "/golden-taste-qr-menu.git/static/media/pizza.f17fe24035fcc2e04fa6.jfif",
+    "static/media/burgar.avif": "/golden-taste-qr-menu.git/static/media/burgar.c169d975dc53feb6cf2f.avif",
+    "static/media/lemonade.jfif": "/golden-taste-qr-menu.git/static/media/lemonade.472f419a5f44b35e4851.jfif",
+    "index.html": "/golden-taste-qr-menu.git/index.html",
+    "main.b39cba43.css.map": "/golden-taste-qr-menu.git/static/css/main.b39cba43.css.map",
+    "main.1bcb7bd3.js.map": "/golden-taste-qr-menu.git/static/js/main.1bcb7bd3.js.map"
   },
   "entrypoints": [
     "static/css/main.b39cba43.css",
-    "static/js/main.7258bd5c.js"
+    "static/js/main.1bcb7bd3.js"
   ]
 }
